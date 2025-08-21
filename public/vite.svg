@@ -1,0 +1,23 @@
+<!-- DesignPro — ICON ONLY (40x40 viewBox) -->
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" role="img" aria-labelledby="title" xmlns="http://www.w3.org/2000/svg">
+  <title>DesignPro logo icon</title>
+  <defs>
+    <linearGradient id="gp" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4F46E5"></stop>
+      <stop offset="1" stop-color="#9333EA"></stop>
+    </linearGradient>
+  </defs>
+
+  <!-- Geometric "D" skeleton -->
+  <path d="M10 8V32H20a12 12 0 0 0 0-24H10Z" fill="none" stroke="url(#gp)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path>
+
+  <!-- Abstract interior room / isometric corner -->
+  <path d="M16 14L24 12L32 16V24L24 20L16 22V14Z" fill="none" stroke="url(#gp)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
+
+  <!-- Ruler/grid ticks (precision cue) -->
+  <path d="M10 12h3 M10 16h3 M10 20h3 M10 24h3 M10 28h3" stroke="url(#gp)" stroke-width="1.6" stroke-linecap="round" opacity=".85"></path>
+
+  <!-- Digital pixels (tech-forward cue) -->
+  <rect x="27.5" y="8.5" width="2.2" height="2.2" rx=".4" fill="url(#gp)"></rect>
+  <rect x="30.7" y="11.3" width="2.2" height="2.2" rx=".4" fill="url(#gp)"></rect>
+</svg>
