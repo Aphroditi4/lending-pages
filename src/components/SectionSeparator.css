@@ -1,0 +1,54 @@
+/* Section Separator Styles */
+.section-separator {
+  position: relative;
+  padding-top: 100px;
+}
+
+.section-separator::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #20b2aa, transparent);
+}
+
+/* Apply to all main sections except Hero */
+#services,
+#features,
+#about,
+#pricing,
+#testimonials,
+#contact {
+  position: relative;
+}
+
+#services::before,
+#features::before,
+#about::before,
+#pricing::before,
+#testimonials::before,
+#contact::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #20b2aa, transparent);
+  z-index: 10;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .section-separator {
+    padding-top: 80px;
+  }
+}
+
+@media (max-width: 640px) {
+  .section-separator {
+    padding-top: 60px;
+  }
+}
