@@ -1,4 +1,5 @@
 import React from 'react'
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom'
 import Header from './components/Header'
 import Hero from './components/Hero'
 import Services from './components/Services'
@@ -8,11 +9,11 @@ import Pricing from './components/Pricing'
 import Testimonials from './components/Testimonials'
 import ContactForm from './components/ContactForm'
 import Footer from './components/Footer'
+import LegalPage from './pages/LegalPage'
 
-function App() {
+function HomePage() {
   return (
-    <div className="min-h-screen">
-      <Header />
+    <>
       <Hero />
       <Services />
       {/* <Features /> */}
@@ -20,8 +21,22 @@ function App() {
       <AboutUs />
       <ContactForm />
       <Testimonials />
-      <Footer />
-    </div>
+    </>
+  )
+}
+
+function App() {
+  return (
+    <Router>
+      <div className="min-h-screen">
+        <Header />
+        <Routes>
+          <Route path="/" element={<HomePage />} />
+          <Route path="/legal/:page" element={<LegalPage />} />
+        </Routes>
+        <Footer />
+      </div>
+    </Router>
   )
 }
 
